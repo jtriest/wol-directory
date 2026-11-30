@@ -2,7 +2,7 @@
 // Updates arrive as a new version of this file (the browser checks it in the background on launch): the
 // new version saves fresh copies of everything, and the page swaps it in with a quiet reload the next
 // time the app is out of sight.
-const CACHE = 'wol-mw2omewv';
+const CACHE = 'wol-mx3shq0n';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 self.addEventListener('install', e => {
   // cache: 'reload' skips the browser's HTTP cache, so a new version never stores stale files.
